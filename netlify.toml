@@ -1,0 +1,10 @@
+[build]
+  # The dashboard is a static React app; Vite writes it to dist/public.
+  command = "pnpm run build:static"
+  publish = "dist/public"
+
+# Client-side routes (wouter) all load the single-page app.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
